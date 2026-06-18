@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #030712; /* Dark background behind Pokedex on desktop */
+}
+
+@layer base {
+  /* Cegah tap highlight default di HP */
+  * {
+    -webkit-tap-highlight-color: transparent;
+    outline-color: transparent;
+  }
+  
+  /* Scrollbar Kustom Pokédex */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #EE1515; /* Merah Pokédex */
+    border-left: 2px solid #030712;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #FACC15; /* Kuning Pikachu */
+    border: 2px solid #030712;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #EAB308;
+  }
+}
+
+/* Gaya Game Nintendo Retro (Neobrutalisme / Flat Comic UI) */
+.card-retro {
+  background-color: #FFFFFF;
+  border: 4px solid #030712;
+  border-radius: 1rem;
+  box-shadow: 4px 4px 0px 0px #030712;
+}
+
+.btn-retro-yellow {
+  background-color: #FACC15; /* Pikachu Yellow */
+  color: #030712;
+  border: 2px solid #030712;
+  border-bottom-width: 5px;
+  border-radius: 0.75rem;
+  font-weight: 900;
+  transition: all 0.1s ease;
+}
+
+.btn-retro-yellow:active {
+  transform: translateY(3px);
+  border-bottom-width: 2px;
+}
+
+.btn-retro-red {
+  background-color: #EF4444; /* Red */
+  color: #FFFFFF;
+  border: 2px solid #030712;
+  border-bottom-width: 5px;
+  border-radius: 0.75rem;
+  font-weight: 900;
+  transition: all 0.1s ease;
+}
+
+.btn-retro-red:active {
+  transform: translateY(3px);
+  border-bottom-width: 2px;
+}
+
+.btn-retro-gray {
+  background-color: #F3F4F6; /* Gray 100 */
+  color: #030712;
+  border: 2px solid #030712;
+  border-bottom-width: 4px;
+  border-radius: 0.5rem;
+  font-weight: 950;
+  transition: all 0.1s ease;
+}
+
+.btn-retro-gray:active {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
